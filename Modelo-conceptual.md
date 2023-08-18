@@ -1,6 +1,10 @@
+![](https://ticsw.github.io/mt1_practicas_guias_proyecto/assets/images/banner.png)
+
+# Diagrama de clases
 
 ![EnForma](https://github.com/lfdiazv1/EnForma/assets/142317142/d5437b66-b62e-4902-a7b4-1c2f5b56a07b)
 
+# Glosario de términos
 
 | Concepto | Descripción | Observaciones |
 |---|---|---|
